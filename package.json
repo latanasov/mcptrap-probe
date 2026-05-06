@@ -1,0 +1,47 @@
+{
+  "name": "mcptrap-probe",
+  "version": "0.1.0",
+  "description": "Probe a local MCP server and submit its tool surface to mcptrap.lyuata.com for static analysis. Read-only, open source.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "audit",
+    "ai-agents",
+    "tool-poisoning",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Lyubomir Atanasov <lyuatanasov@gmail.com> (https://lyuata.com)",
+  "type": "module",
+  "bin": {
+    "mcptrap-probe": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "20.16.11",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  },
+  "homepage": "https://mcptrap.lyuata.com",
+  "bugs": {
+    "url": "https://github.com/latanasov/mcptrap-probe/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/latanasov/mcptrap-probe.git"
+  }
+}
